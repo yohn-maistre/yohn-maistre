@@ -25,7 +25,6 @@ Outside client work I run **Abstraksi**, a small applied-AI research practice in
 | **[ETNOS](https://github.com/yohn-maistre/etnos)** · [live](https://etnos.space) | Open-source community platform for Tanah Papua on AT Protocol: posts, voice notes, a community dictionary and encyclopedia, and an AI librarian agent whose drafts go to human review. | TypeScript · Svelte 5 · Cloudflare Workers · Durable Objects |
 | **[Klerk](https://github.com/yohn-maistre/document-intelligence-assistant)** | Agentic document intelligence over Google Drive: hybrid retrieval (BGE-M3 + BM25, RRF, ColBERT rerank), grounded citations, refuses when evidence is missing. EN/ID. 247 tests. | Python · LangGraph · PydanticAI · LanceDB · Docling |
 | **[Aksara](https://github.com/yohn-maistre/aksara)** | Multi-agent workspace platform with sandboxed agent computers and a shared document library, piloted in a local government office in 2025. | FastAPI · Next.js · PostgreSQL/pgvector · RabbitMQ |
-| **[ATLAS](https://github.com/yohn-maistre/atlas-multi-agent-threat-intel)** | Voice-driven multi-agent operations center: LangGraph orchestrator over seven specialist agents with human-approval gates. | LangGraph · LiveKit · Neo4j/Graphiti · Redis Streams |
 | **[CareCompass](https://github.com/yohn-maistre/carecompass-clinical-triage)** | Clinical triage model trained from scratch: multi-task hierarchical attention network, 93.3% ± 2.3% 5-fold accuracy, uncertainty via MC Dropout. | PyTorch · FastAPI · ONNX |
 
 ## Stack
